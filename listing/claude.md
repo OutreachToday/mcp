@@ -12,7 +12,7 @@ Outreach2day
 Check domains, set up cold email mailboxes with warm-up, build campaigns and read replies in your Outreach2day workspace. You approve and pay each order.
 ```
 
-**Description, ≤2000** [1171]
+**Description, ≤2000** [1321]
 ```
 Outreach2day is cold email infrastructure for agencies and outbound teams. This connector lets Claude work in your Outreach2day workspace.
 
@@ -21,6 +21,7 @@ What it does:
 - Mailboxes and warm-up: list mailboxes, start warm-up, and read inbox rate and spam rate per mailbox.
 - Orders: quote domains and mailboxes at server-side prices. You approve each order and pay through Stripe checkout; Claude only creates the checkout link.
 - Campaigns: create draft campaigns, write sequence steps, import contacts, attach warmed mailboxes, run a preflight check, launch after you confirm, pause, and read stats and replies.
+- LinkedIn: add LinkedIn steps to a campaign for an account connected in the app: view profile, like a post, connection request with a note, message.
 - Copy: check a subject line and body for spam trigger words.
 - Integrations: sync mailboxes to Instantly and Smartlead.
 

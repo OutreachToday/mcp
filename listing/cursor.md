@@ -12,14 +12,14 @@ https://github.com/OutreachToday/mcp
 Outreach2day
 ```
 
-**Description** [133]
+**Description** [163]
 ```
-Cold email infrastructure: check and buy domains, create mailboxes with SPF, DKIM and DMARC, run warm-up and campaigns, read replies.
+Cold email infrastructure: check and buy domains, create mailboxes with SPF, DKIM and DMARC, run warm-up and campaigns with email and LinkedIn steps, read replies.
 ```
 
 **Category:** Productivity
 
-**Keywords:** cold-email, email-deliverability, mailboxes, warm-up, mcp
+**Keywords:** cold-email, email-deliverability, mailboxes, warm-up, linkedin, mcp
 
 **Sign-in:** after install, Cursor shows the server as needing sign-in. The user signs in from Cursor Settings → MCP with an Outreach2day account (OAuth).
 

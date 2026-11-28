@@ -23,3 +23,9 @@ On ChatGPT the server lists 18 tools (tool profile `openai`, backend `src/api/mc
 **Domain verification:** the token from the portal goes into the `OPENAI_APPS_CHALLENGE` env var of the public API; the server returns it at `https://public.outreach2day.com/.well-known/openai-apps-challenge`.
 
 **Screenshots:** none. The server returns no UI, and the portal allows screenshots only with UI.
+
+**LinkedIn line for the next package version** [139]. Not yet in `openai-plugin/plugin.json`: a change there needs a new `version` and a new review. Add it to `longDescription` after the campaign line; it names no price, as the ChatGPT profile requires.
+
+```
+- Add LinkedIn steps to a campaign for an account connected in the app: view profile, like a post, connection request with a note, message.
+```

@@ -2,7 +2,7 @@
   "name": "outreach2day",
   "displayName": "Outreach2day",
   "version": "1.0.0",
-  "description": "Cold email infrastructure: check and buy domains, create mailboxes with SPF, DKIM and DMARC, run warm-up and campaigns, read replies.",
+  "description": "Cold email infrastructure: check and buy domains, create mailboxes with SPF, DKIM and DMARC, run warm-up and campaigns with email and LinkedIn steps, read replies.",
   "author": {
     "name": "Outreach2day",
     "email": "support@outreach2day.com",
@@ -17,6 +17,7 @@
     "email-deliverability",
     "mailboxes",
     "warm-up",
+    "linkedin",
     "mcp"
   ],
   "mcpServers": "mcp.json",

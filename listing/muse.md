@@ -12,9 +12,9 @@ Outreach2day
 Cold email domains, mailboxes and warm-up at $2.50 per mailbox a month
 ```
 
-**Product description** [435]
+**Product description** [586]
 ```
-Outreach2day is cold email infrastructure for agencies and outbound teams. The connector works in the user's Outreach2day workspace: check domain availability, list domains and mailboxes, start warm-up and read inbox rate per mailbox, build draft campaigns with steps and contacts, launch after a preflight check, and read stats and replies. Orders are quoted by the server; the user approves each one and pays on a Stripe-hosted page.
+Outreach2day is cold email infrastructure for agencies and outbound teams. The connector works in the user's Outreach2day workspace: check domain availability, list domains and mailboxes, start warm-up and read inbox rate per mailbox, build draft campaigns with steps and contacts, launch after a preflight check, and read stats and replies. Campaigns can include LinkedIn steps (view profile, like a post, connection request with a note, message) for a LinkedIn account connected in the app. Orders are quoted by the server; the user approves each one and pays on a Stripe-hosted page.
 ```
 
 **Connector interface:** remote MCP server
