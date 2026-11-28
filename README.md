@@ -235,7 +235,6 @@ A campaign can mix email and LinkedIn steps. Connect your own LinkedIn account i
 - Warm branch: when a lead answers positively, the campaign sends your prepared reply in the email thread, can send a connection request, and notifies you in Slack, Telegram or a webhook (`warm_reply_text`, `warm_invite`, `notify_url`)
 - Leads: import contacts with a `linkedin_url` column (the profile URL)
 - Price: $29 a month per connected LinkedIn account
-- Not available: InMail, voice notes, follows
 
 ## Use case: AI SDR
 
