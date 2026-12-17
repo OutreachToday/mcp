@@ -327,6 +327,34 @@ npx skills add OutreachToday/mcp --skill outreach2day-campaign-preflight
 | [Spintax linter](skills/cold-email-spintax-linter/SKILL.md) | Detects double-brace ({{RANDOM\|a\|b}}) and single-brace ({a\|b}) syntax |
 | [Subject line spintax generator](skills/subject-line-spintax-generator/SKILL.md) | Builds 3 to 8 structural families so results can be measured per family |
 
+## Check the math locally
+
+The [follow-up capacity](skills/outbound-cohort-capacity/SKILL.md) and [campaign comparison](skills/outreach2day-campaign-comparison/SKILL.md) skills work in chat. For reproducible numbers, run the optional [Python calculator](scripts/outbound.py) from a checkout of this repository. It reads aggregate JSON on standard input and prints the result. No account, packages or network calls required.
+
+Use one sender pool and dates in the same timezone. Include every email step, even when two dates coincide. Exclude warming mailboxes and the proposed batch from existing commitments.
+
+```sh
+python3 scripts/outbound.py capacity <<'JSON'
+{"requested":60,"steps":["2027-01-04","2027-01-06","2027-01-08"],"days":{
+  "2027-01-04":{"capacity":100,"committed":20,"reserved":0},
+  "2027-01-06":{"capacity":100,"committed":85,"reserved":0},
+  "2027-01-08":{"capacity":100,"committed":50,"reserved":0}
+}}
+JSON
+```
+
+Wednesday limits the batch to 15. Defer 45 and recalculate their dates before scheduling.
+
+For two campaigns, use matching time windows and the same event definitions. Missing events or zero sends produce null rates.
+
+```sh
+python3 scripts/outbound.py compare <<'JSON'
+{"a":{"window":"last_7_days","sent":50,"replies":2},"b":{"window":"last_7_days","sent":100,"replies":3}}
+JSON
+```
+
+Campaign B got one more reply but one fewer reply per 100 sends. Bounce rates are unknown.
+
 ## Privacy and support
 
 Privacy policy: <https://outreach2day.com/privacy> (section "AI Assistants, API and MCP"). Terms: <https://outreach2day.com/terms>. Support: support@outreach2day.com or the in-app chat.
