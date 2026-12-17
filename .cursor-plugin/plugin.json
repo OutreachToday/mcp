@@ -1,7 +1,7 @@
 {
   "name": "outreach2day",
   "displayName": "Outreach2day",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Plan cold email volume, audit DNS, review copy and check campaign readiness with 28 agent skills. Connect Outreach2day MCP to manage domains, mailboxes, warmup and campaigns.",
   "author": {
     "name": "Outreach2day",
