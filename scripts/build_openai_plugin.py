@@ -73,7 +73,7 @@ SKILL_PATCHES = {
         (
             "Ask for the user's vendor prices. If they have none, use Outreach2day list prices as an example and say so:\n"
             "\n"
-            "- Mailbox: $2.50 per mailbox per month, warm-up and sending included.\n"
+            "- Mailbox: $2.50 per mailbox per month, warmup and a sequencer included.\n"
             "- Domain: about $13 a year for .com, about $5 a year for .info.\n",
             "Ask for the user's vendor prices: the price per mailbox per month and the price per domain per year. "
             "If they have none, leave the cost table out, give the plan and the timeline, and say that the cost is "

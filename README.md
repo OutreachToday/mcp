@@ -1,6 +1,14 @@
 <p align="center"><img src="assets/logo.png" width="96" alt="Outreach2day logo"></p>
 
-# Outreach2day MCP server
+# Outreach2day MCP server and cold email skills
+
+**[Browse 28 skills](#skills)** · [Download individual skills](https://outreach2day.com/skills) · [Connect your workspace](https://outreach2day.com/mcp)
+
+You have 80 email slots today and 15 on Wednesday. Can you start 60 leads today if every lead needs a Wednesday follow-up? Try the [follow-up capacity skill](skills/outbound-cohort-capacity/SKILL.md) with daily totals alone. It shows why only 15 fit and which day limits your batch.
+
+```sh
+npx skills add OutreachToday/mcp --skill outbound-cohort-capacity
+```
 
 Remote MCP server for [Outreach2day](https://outreach2day.com), cold email infrastructure with its own sequencer. Your AI assistant checks and buys domains, creates mailboxes with SPF, DKIM and DMARC, runs warm-up, builds campaigns with email and LinkedIn steps and reads replies. It quotes every order; you approve it and pay on a Stripe-hosted page.
 
@@ -260,11 +268,64 @@ You approve every order and every launch in the chat.
 
 ## Skills
 
-`skills/` holds three agent skills from <https://outreach2day.com/skills> that work with or without the server:
+Pick one task below. Each link opens a readable SKILL.md. Review it before installation, then run the CLI in your project and select your assistant.
 
-- `email-dns-audit`: SPF, DKIM, DMARC, MX audit per sending domain with exact record fixes
-- `cold-email-spintax-linter`: finds spintax and merge variable errors before launch
-- `cold-email-capacity-planner`: mailboxes, domains, timeline and cost from a volume target
+```sh
+npx skills add OutreachToday/mcp --list
+npx skills add OutreachToday/mcp --skill outreach2day-campaign-preflight
+```
+
+**Try a draft without connecting an account.** Ask your assistant to use campaign preflight offline. “My email draft has a positive readiness flag and zero attached mailboxes. Can I launch?” Expect HOLD and a request to check the missing sender.
+
+**For live checks**, connect [Outreach2day MCP](https://outreach2day.com/mcp) separately. Skills starting with `outreach2day-` can use redacted examples or the tools named in each file. Workspace checks require sign-in. Live copy checks send text to Outreach2day. DNS and reputation lookups can send domains to external services. Keep sensitive data out of prompts. Review permissions before connecting. The MCP server also supports changes beyond these review workflows.
+
+### Infrastructure
+
+| Skill | What it checks |
+|---|---|
+| [Capacity planner](skills/cold-email-capacity-planner/SKILL.md) | Uses 25 emails per mailbox per working day, about 550 a month |
+| [Sending domain activation check](skills/outreach2day-domain-activation/SKILL.md) | Separates DNS activation from redirect status |
+| [Sending domain planner](skills/sending-domain-planner/SKILL.md) | Computes the domain count from mailboxes and mailboxes per domain |
+
+### Operations
+
+| Skill | What it checks |
+|---|---|
+| [Campaign metrics reader](skills/campaign-metrics-reader/SKILL.md) | Uses emails sent as the denominator |
+| [Cold email campaign comparison](skills/outreach2day-campaign-comparison/SKILL.md) | Compares reply and bounce rates over the same time window |
+| [Cold email campaign preflight](skills/outreach2day-campaign-preflight/SKILL.md) | Identifies missing contacts, steps or senders |
+| [Cold email follow-up capacity](skills/outbound-cohort-capacity/SKILL.md) | Counts every email due on each send date |
+| [Lead list cleaner](skills/lead-list-cleaner/SKILL.md) | Flags duplicates, missing fields and suppressed contacts before import |
+| [Mailbox export readiness](skills/outreach2day-sequencer-handoff/SKILL.md) | Checks the destination account and available senders |
+| [Mailbox warmup readiness](skills/outreach2day-sender-readiness/SKILL.md) | Separates confirmed senders from estimates |
+| [Reply classifier](skills/cold-reply-classifier/SKILL.md) | Assigns one of ten labels, from interested to bounce, to each reply |
+
+### Deliverability
+
+| Skill | What it checks |
+|---|---|
+| [Blacklist check](skills/email-blacklist-check/SKILL.md) | Builds the right DNS queries for IP lists (reversed IP) and domain lists |
+| [Bounce triage](skills/bounce-triage/SKILL.md) | Reads SMTP reply codes and enhanced status codes such as 5.1.1, 5.2.2, 5.7.1 and 5.7.26 |
+| [Burned domain detector](skills/burned-domain-detector/SKILL.md) | Builds a baseline per domain from its own early weeks of sending |
+| [Complaint rate guard](skills/complaint-rate-guard/SKILL.md) | Applies the public Google and Yahoo sender rules: complaints under 0.3%, aim under 0.1% |
+| [Email DNS audit](skills/email-dns-audit/SKILL.md) | Finds duplicate SPF records and counts SPF DNS lookups against the limit of 10 |
+| [Placement reader](skills/inbox-placement-reader/SKILL.md) | Splits results by Google Workspace, Gmail, Microsoft 365, Outlook and Yahoo |
+| [Seed test planner](skills/seed-test-planner/SKILL.md) | Turns a vague goal into one testable question per plan |
+| [Warmup metrics reader](skills/warmup-metrics-reader/SKILL.md) | Explains why warmup scores overstate cold email placement |
+
+### Copy
+
+| Skill | What it checks |
+|---|---|
+| [Cold email copy recheck](skills/outreach2day-copy-recheck/SKILL.md) | Checks two drafts and flags changes to the offer |
+| [Copy fatigue and rotation](skills/copy-fatigue-rotation/SKILL.md) | Groups templates by opener, structure, call to action and length (wording ignored) |
+| [Copy reviewer](skills/cold-email-copy-reviewer/SKILL.md) | Counts body words and flags emails over about 80 words |
+| [Follow-up planner](skills/follow-up-sequence-planner/SKILL.md) | Schedules the first email plus 4 follow-ups with 2-3-5-5 day gaps: days 0, 2, 5, 10 and 15 |
+| [Link checker](skills/cold-email-link-checker/SKILL.md) | Runs a regex gate for URLs, www. and bare domains across subject, body and signature |
+| [Merge variable check](skills/merge-variable-render-check/SKILL.md) | Maps every {{variable}} in subjects, bodies and signatures to a column |
+| [Opener writer](skills/cold-email-opener-writer/SKILL.md) | Writes the first email as a condition plus a yes/no fit question |
+| [Spintax linter](skills/cold-email-spintax-linter/SKILL.md) | Detects double-brace ({{RANDOM\|a\|b}}) and single-brace ({a\|b}) syntax |
+| [Subject line spintax generator](skills/subject-line-spintax-generator/SKILL.md) | Builds 3 to 8 structural families so results can be measured per family |
 
 ## Privacy and support
 

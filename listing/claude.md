@@ -132,4 +132,4 @@ https://github.com/OutreachToday/mcp
 Outreach2day MCP server for cold email domains, mailboxes, warm-up and campaigns, plus skills for DNS audits, spintax and capacity.
 ```
 
-**Skills included:** `email-dns-audit`, `cold-email-spintax-linter`, `cold-email-capacity-planner`.
+**Skills included:** 28 cold email skills covering DNS, copy, sender readiness, follow-up capacity, campaign preflight and reply analysis.

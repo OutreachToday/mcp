@@ -13,7 +13,7 @@ Copy for the AI app store listings of the Outreach2day MCP server. One file per 
 ## Shared facts
 
 - Server: `https://public.outreach2day.com/mcp` (Streamable HTTP)
-- Auth: OAuth 2.1 with dynamic client registration, Client ID Metadata Documents and PKCE. Every tool needs a signed-in Outreach2day account.
+- Auth: OAuth 2.1 with dynamic client registration, Client ID Metadata Documents and PKCE. Workspace tools require sign-in. The public server exposes check_copy, check_domains, suggest_domains and get_pricing without an account. Available tools and sign-in prompts vary by client.
 - Docs: https://outreach2day.com/mcp
 - Privacy policy: https://outreach2day.com/privacy (section "AI Assistants, API and MCP")
 - Terms: https://outreach2day.com/terms
