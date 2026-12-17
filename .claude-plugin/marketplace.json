@@ -11,8 +11,8 @@
     {
       "name": "outreach2day",
       "source": "./",
-      "description": "Cold email infrastructure MCP server (domains, mailboxes, warm-up, campaigns) and cold email skills.",
-      "version": "1.0.0",
+      "description": "Plan cold email volume, audit DNS, review copy and check campaign readiness with 28 agent skills. Connect Outreach2day MCP to manage domains, mailboxes, warmup and campaigns.",
+      "version": "1.2.0",
       "category": "productivity",
       "homepage": "https://outreach2day.com/mcp"
     }

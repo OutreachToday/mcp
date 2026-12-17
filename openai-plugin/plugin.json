@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "outreach2day",
-  "version": "1.0.1",
-  "description": "Cold email infrastructure in ChatGPT and Codex: read workspace status, domains, mailboxes and warm-up, build and launch campaigns, read stats and replies. Remote MCP server plus skills for DNS audits, spintax linting and capacity planning.",
+  "version": "1.2.0",
+  "description": "Plan cold email volume, audit DNS, review copy and check campaign readiness with 28 agent skills. Connect Outreach2day MCP to manage domains, mailboxes, warmup and campaigns.",
   "author": {
     "name": "Outreach2day",
     "email": "support@outreach2day.com",
@@ -17,14 +17,15 @@
     "mailboxes",
     "warm-up",
     "campaigns",
-    "outbound"
+    "outbound",
+    "agent-skills"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Outreach2day",
         "shortDescription": "Manage cold email mailboxes",
-        "longDescription": "Outreach2day runs the infrastructure behind cold email: sending domains, mailboxes with SPF, DKIM and DMARC, warm-up and campaigns. This plugin connects ChatGPT and Codex to your Outreach2day workspace.\n\nWhat you can do:\n- Check an email subject and body for spam trigger words before you send it.\n- See the workspace at a glance: domains, mailboxes by state, warm-up progress, campaigns and the one thing to do next.\n- List domains with DNS status and nameservers, and list mailboxes. Connect domains you already own and get the nameservers to set.\n- Start warm-up for new mailboxes and follow the inbox rate per mailbox until they are ready to send (about two weeks).\n- Build a campaign as a draft: steps with delays, contacts from CSV text, ready mailboxes. Run a preflight check, then launch after you confirm in the chat. Pause it at any time.\n- Read campaign stats (sent, replies, bounces) and recent replies with their intent.\n- Send mailboxes to your Instantly or Smartlead account after you confirm, if you send from your own sequencer.\n\nBundled skills: an email DNS audit (SPF, DKIM, DMARC, MX, tracking domain), a spintax and merge-variable linter, and a capacity planner that turns a monthly volume target into mailboxes, domains and a ramp timeline.\n\nWho it is for: founders, agencies and sales teams that send cold email from their own domains.\n\nLimits: you need an Outreach2day account; you sign in with OAuth and pick one workspace. New domains and mailboxes are set up in the Outreach2day web app at app.outreach2day.com. The plugin has no delete tools and never returns mailbox passwords. Nothing is sent until you confirm a launch, and a launch is refused until the preflight check passes and every attached mailbox is ready to send.",
+        "longDescription": "Outreach2day runs the infrastructure behind cold email: sending domains, mailboxes with SPF, DKIM and DMARC, warm-up and campaigns. This plugin connects ChatGPT and Codex to your Outreach2day workspace.\n\nWhat you can do:\n- Check an email subject and body for spam trigger words before you send it.\n- See the workspace at a glance: domains, mailboxes by state, warm-up progress, campaigns and the one thing to do next.\n- List domains with DNS status and nameservers, and list mailboxes. Connect domains you already own and get the nameservers to set.\n- Start warm-up for new mailboxes and follow the inbox rate per mailbox until they are ready to send (about two weeks).\n- Build a campaign as a draft: steps with delays, contacts from CSV text, ready mailboxes. Run a preflight check, then launch after you confirm in the chat. Pause it at any time.\n- Read campaign stats (sent, replies, bounces) and recent replies with their intent.\n- Send mailboxes to your Instantly or Smartlead account after you confirm, if you send from your own sequencer.\n\nTry 28 cold email skills. Work out how many leads fit next week, check a rewrite for lost details, audit email DNS and find out why a campaign is blocked. Use a redacted example first or connect your workspace for live checks.\n\nWho it is for: founders, agencies and sales teams that send cold email from their own domains.\n\nLimits: you need an Outreach2day account; you sign in with OAuth and pick one workspace. New domains and mailboxes are set up in the Outreach2day web app at app.outreach2day.com. The plugin has no delete tools and never returns mailbox passwords. Nothing is sent until you confirm a launch, and a launch is refused until the preflight check passes and every attached mailbox is ready to send.",
         "developerName": "Outreach2day",
         "category": "Business & Operations",
         "capabilities": [
@@ -107,7 +108,7 @@
         "commerce_description": "The plugin does not sell anything or take payments in ChatGPT or Codex. Domains and mailboxes are ordered and paid in the Outreach2day web app."
       },
       "publication": {
-        "release_notes": "First package upload: listing metadata, starter prompts, five positive and three negative review cases, and three bundled skills (email DNS audit, spintax linter, capacity planner). The MCP server at https://public.outreach2day.com/mcp is unchanged."
+        "release_notes": "Adds a follow-up capacity calculator, campaign preflight, sender readiness and a library of cold email review skills. Includes offline examples. Workspace access requires sign-in."
       }
     }
   }

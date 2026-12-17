@@ -20,7 +20,7 @@ python3 scripts/build_openai_plugin.py --check-only           # checks only
 
 The script checks the limits from [Plugin submission errors](https://developers.openai.com/plugins/deploy/submission-errors): name and version format, 30-character display name and subtitle, at most 3 starter prompts of 128 characters without @mentions, a supported category, HTTPS listing URLs, brand color contrast, square PNG icons, exactly 5 positive and 3 negative cases with their required fields, tool names that the server lists to OpenAI clients, no `test_credentials`, `reviewer_instructions`, `apps`, `hooks` or screenshots, skill front matter, and no secrets. OpenAI has no public validator CLI; the portal validates on upload.
 
-Local install check with Codex CLI 0.162 or newer: add a marketplace whose entry points at `dist/openai-plugin`, then `codex plugin add outreach2day@<marketplace>`, `codex mcp list` (shows the server, "Not logged in" until OAuth) and the three skills as `outreach2day:<skill>`.
+Local install check with Codex CLI 0.162 or newer: add a marketplace whose entry points at `dist/openai-plugin`, then `codex plugin add outreach2day@<marketplace>`, `codex mcp list` (shows the server, "Not logged in" until OAuth) and the bundled skills as `outreach2day:<skill>`.
 
 ## Upload
 

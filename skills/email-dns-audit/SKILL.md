@@ -78,12 +78,12 @@ Then a list of the exact DNS records to publish (type, host, value), in the orde
 
 ## Example
 
-Input: `example.com`, sends from Google Workspace and a sequencer. TXT shows `v=spf1 include:_spf.google.com ~all` and `v=spf1 include:sendgrid.net ~all`. No `_dmarc` record.
+Input: `example.com`, sends from Google Workspace and Mailgun. TXT shows `v=spf1 include:_spf.google.com ~all` and `v=spf1 include:mailgun.org ~all`. No `_dmarc` record.
 
 Output (abridged):
 
 | Check | Status | Found | Fix |
 |---|---|---|---|
-| SPF single record | FAIL | 2 v=spf1 records | merge: `v=spf1 include:_spf.google.com include:sendgrid.net ~all` |
+| SPF single record | FAIL | 2 v=spf1 records | merge: `v=spf1 include:_spf.google.com include:mailgun.org ~all` |
 | DMARC record | FAIL | none | `_dmarc` TXT `v=DMARC1; p=none; rua=mailto:dmarc@example.com` |
 | DKIM google | PASS | 2048-bit key | none |
