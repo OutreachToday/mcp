@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "outreach2day": {
+      "type": "http",
+      "url": "https://public.outreach2day.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "outreach2day",
+  "version": "1.2.1",
+  "description": "Plan cold email volume, audit DNS, review copy and check campaign readiness with 28 agent skills. Connect Outreach2day MCP to manage domains, mailboxes, warmup and campaigns.",
+  "author": {
+    "name": "Outreach2day",
+    "email": "support@outreach2day.com",
+    "url": "https://outreach2day.com"
+  },
+  "homepage": "https://outreach2day.com/mcp",
+  "privacyPolicyUrl": "https://outreach2day.com/privacy",
+  "repository": "https://github.com/OutreachToday/mcp",
+  "license": "MIT",
+  "keywords": [
+    "cold-email",
+    "email-deliverability",
+    "mailboxes",
+    "warm-up",
+    "domains",
+    "mcp",
+    "outbound",
+    "agent-skills"
+  ]
+}
